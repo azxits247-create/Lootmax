@@ -1,0 +1,6 @@
+{
+  "name": "Lootmax",
+  "description": "O maior marketplace para gamers comprarem e venderem itens e contas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
